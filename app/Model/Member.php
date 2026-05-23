@@ -1,0 +1,50 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Model;
+
+
+
+/**
+ * @property int $id 
+ * @property string $email 
+ * @property string $passwd 
+ * @property string $register_at 
+ * @property string $login_at 
+ * @property int $status 
+ * @property string $login_ip 
+ * @property string $login_address 
+ * @property string $points 
+ * @property int $is_agent 
+ * @property int $pid 
+ * @property string $tree 
+ * @property int $level 
+ * @property string $avatar 
+ * @property string $invite_code 
+ * @property string $update_at 
+ * @property string $realname 
+ * @property string $idcard 
+ * @property int $audit_status 
+ * @property string $trade_passwd 
+ * @property int $contract_switch 
+ * @property int $withdraw_status 
+ * @property string $customer_link 
+ */
+class Member extends Model
+{
+    /**
+     * The table associated with the model.
+     */
+    protected ?string $table = 'member';
+
+    /**
+     * The attributes that are mass assignable.
+     */
+    protected array $fillable = [];
+
+    /**
+     * The attributes that should be cast to native types.
+     */
+    protected array $casts = ['id' => 'integer', 'status' => 'integer', 'is_agent' => 'integer', 'pid' => 'integer', 'level' => 'integer', 'audit_status' => 'integer', 'contract_switch' => 'integer', 'withdraw_status' => 'integer'];
+}
